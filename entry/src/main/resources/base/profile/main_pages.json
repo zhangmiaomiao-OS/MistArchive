@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/GamePage",
+    "pages/ClueBoardPage",
+    "pages/DeductionPage",
+    "pages/EndingPage"
+  ]
+}
